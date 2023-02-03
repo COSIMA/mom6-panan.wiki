@@ -39,3 +39,9 @@ Otherwise, you can generate a suite of masks for different processor counts in a
 $ check_mask --grid_file ocean_mosaic.nc --ocean_topog ocean_topog.nc \
   --min_pe <min_processors> --max_pe <max_processors>
 ```
+
+# Forcing
+This is a pretty tricky part of the whole puzzle. A modification of the original workflow used to set up the forcing has been packaged up as the [mom6-regional-scripts](https://github.com/COSIMA/mom6-regional-scripts). Unfortunately, this isn't entirely general and will probably still require you to get your hands dirty. The two main considerations are:
+
+1. boundary forcing (cut out from a source model)
+2. initial condition (restart/snapshot from a source model)
